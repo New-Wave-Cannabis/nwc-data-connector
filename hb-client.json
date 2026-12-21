@@ -1,0 +1,17 @@
+{
+  "client_id": "https://new-wave-cannabis.github.io/nwc-data-connector/hb-client.json",
+  "client_name": "New Wave Cannabis data connector (read only)",
+  "client_uri": "https://new-wave-cannabis.github.io/nwc-data-connector/",
+  "redirect_uris": [
+    "http://127.0.0.1:8766/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "organization_metadata:read inventory:read product_lines:read"
+}
